@@ -1,2 +1,2 @@
-# js-repaso-n8n
-Repaso de JS al momento de estudiar n8n
+** REPASO JS AL ESTUDIAR n8n
+Este proyecto es para repasar módulos, estructura, VITE
